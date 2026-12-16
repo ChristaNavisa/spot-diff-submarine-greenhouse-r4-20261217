@@ -1,0 +1,4 @@
+body { margin: 0; background: #04141f; font-family: Verdana, sans-serif; }
+#wrap { max-width: 1280px; margin: 0 auto; padding: 10px; }
+#stage { width: 100%; height: auto; display: block; border-radius: 14px; cursor: crosshair; }
+#help { color: #7fd4e8; text-align: center; font-size: 15px; }
